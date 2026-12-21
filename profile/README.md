@@ -74,3 +74,7 @@ Neue Plugins startet ihr mit dem Plugin Framework `plugin-framework` („Use thi
 - Die Repos hier pflegt ATAMYA. Partner haben Lesezugriff, Änderungen machen nur wir.
 - Fragen, Fehler und Wünsche schickt ihr als Ticket an den ATAMYA-Support (Jira). Nennt dabei das Repo und die Version. Verbesserungsvorschläge bauen wir selbst ein.
 - Sicherheitsprobleme meldet ihr ebenfalls als Ticket, mit dem Vermerk „vertraulich“ (siehe `SECURITY.md`).
+
+[`LICENSE`]: https://github.com/atamya-gmbh/.github/blob/main/profile/LICENSE
+[`NOTICE`]: https://github.com/atamya-gmbh/.github/blob/main/profile/NOTICE
+[`SECURITY.md`]: https://github.com/atamya-gmbh/.github/blob/main/SECURITY.md
