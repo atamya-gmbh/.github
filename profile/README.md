@@ -43,7 +43,7 @@ Neue Plugins startet ihr mit dem Plugin Framework `plugin-framework` („Use thi
 
 | Datei | Inhalt |
 |---|---|
-| [`README.md`] | Zweck, Servervoraussetzungen, Installation, Konfiguration, genutzte externe Dienste, Betrieb |
+| [`README.md`] | Zweck, Servervoraussetzungen, Installation, Konfiguration, genutzte externe Dienste, Betrieb - (gerade geöffnet) |
 | [`LICENSE`] | Apache-Lizenz 2.0, unverändert |
 | [`NOTICE`] | Copyright und Hinweise auf Drittkomponenten |
 | [`SECURITY.md`] | Wie man Sicherheitsprobleme meldet |
@@ -71,10 +71,11 @@ Neue Plugins startet ihr mit dem Plugin Framework `plugin-framework` („Use thi
 - Drittkomponenten müssen mit der Apache-Lizenz 2.0 vereinbar sein. Komponenten unter GPL, AGPL, SSPL oder ähnlichen Lizenzen kommen nicht in Plugins.
 
 **Zusammenarbeit**
-- Die Repos hier pflegt ATAMYA. Partner haben Lesezugriff, Änderungen machen nur wir.
+- Die Repos hier pflegt ATAMYA. Partner können Schreibzugriff bekommen, Lesezugriff für viele Informationen ist public. Für einige spezielle Repos muß Lesezugriff angefordert werden.
 - Fragen, Fehler und Wünsche schickt ihr als Ticket an den ATAMYA-Support (Jira). Nennt dabei das Repo und die Version. Verbesserungsvorschläge bauen wir selbst ein.
 - Sicherheitsprobleme meldet ihr ebenfalls als Ticket, mit dem Vermerk „vertraulich“ (siehe `SECURITY.md`).
 
+[`README.md`]: https://github.com/atamya-gmbh/.github/blob/main/profile/README.md
 [`LICENSE`]: https://github.com/atamya-gmbh/.github/blob/main/profile/LICENSE
 [`NOTICE`]: https://github.com/atamya-gmbh/.github/blob/main/profile/NOTICE
 [`SECURITY.md`]: https://github.com/atamya-gmbh/.github/blob/main/SECURITY.md
