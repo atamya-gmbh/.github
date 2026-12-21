@@ -16,7 +16,7 @@ Hier stellt die ATAMYA GmbH ihren Partnern Plugins, das Plugin Framework und Bei
 
 > **Entwurf** – dieser Abschnitt ist noch nicht abgestimmt.
 
-Alle Repos stehen unter der [Apache-Lizenz 2.0](https://www.apache.org/licenses/LICENSE-2.0), sofern im Repo nichts anderes steht.
+Alle Repos stehen unter der [Apache-Lizenz 2.0](LICENSE), sofern im Repo nichts anderes steht.
 
 Ihr dürft:
 - den Code nutzen, auch kommerziell und in Kundenprojekten
