@@ -23,7 +23,7 @@ Ihr dürft:
 - ihn verändern und eure Fassung weitergeben
 
 Dabei gilt:
-- `LICENSE` und `NOTICE` bleiben in jeder Kopie und jeder Weitergabe enthalten.
+- [`LICENSE`] und [`NOTICE`] bleiben in jeder Kopie und jeder Weitergabe enthalten.
 - Geänderte Dateien kennzeichnet ihr als geändert.
 - Name und Logo von ATAMYA sind Marken der ATAMYA GmbH. Die Lizenz erlaubt nicht, sie für eigene Produkte oder Plugins zu verwenden. Ein Hinweis wie „für die ATAMYA Product Cloud“ ist in Ordnung.
 - Der Code kommt ohne Gewährleistung, so wie in der Lizenz beschrieben.
@@ -43,10 +43,10 @@ Neue Plugins startet ihr mit dem Plugin Framework `plugin-framework` („Use thi
 
 | Datei | Inhalt |
 |---|---|
-| `README.md` | Zweck, Servervoraussetzungen, Installation, Konfiguration, genutzte externe Dienste, Betrieb |
-| `LICENSE` | Apache-Lizenz 2.0, unverändert |
-| `NOTICE` | Copyright und Hinweise auf Drittkomponenten |
-| `SECURITY.md` | Wie man Sicherheitsprobleme meldet |
+| [`README.md`] | Zweck, Servervoraussetzungen, Installation, Konfiguration, genutzte externe Dienste, Betrieb |
+| [`LICENSE`] | Apache-Lizenz 2.0, unverändert |
+| [`NOTICE`] | Copyright und Hinweise auf Drittkomponenten |
+| [`SECURITY.md`] | Wie man Sicherheitsprobleme meldet |
 | `AGENTS.md` | Regeln für KI-Coding-Agents |
 | `.gitignore` | Schließt Zugangsdaten, Daten und Builds aus |
 | Secret-Scan | Prüft bei jedem Push, ob Zugangsdaten im Code stehen |
