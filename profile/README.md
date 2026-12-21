@@ -14,8 +14,6 @@ Hier stellt die ATAMYA GmbH ihren Partnern Plugins, das Plugin Framework und Bei
 
 ## Lizenz
 
-> **Entwurf** – dieser Abschnitt ist noch nicht abgestimmt.
-
 Alle Repos stehen unter der [Apache-Lizenz 2.0](LICENSE), sofern im Repo nichts anderes steht.
 
 Ihr dürft:
@@ -43,7 +41,7 @@ Neue Plugins startet ihr mit dem Plugin Framework `plugin-framework` („Use thi
 
 | Datei | Inhalt |
 |---|---|
-| [`README.md`] | Zweck, Servervoraussetzungen, Installation, Konfiguration, genutzte externe Dienste, Betrieb - (gerade geöffnet) |
+| [`README.md`] | Zweck, Servervoraussetzungen, Installation, Konfiguration, genutzte externe Dienste, Betrieb |
 | [`LICENSE`] | Apache-Lizenz 2.0, unverändert |
 | [`NOTICE`] | Copyright und Hinweise auf Drittkomponenten |
 | [`SECURITY.md`] | Wie man Sicherheitsprobleme meldet |
@@ -73,7 +71,7 @@ Neue Plugins startet ihr mit dem Plugin Framework `plugin-framework` („Use thi
 **Zusammenarbeit**
 - Die Repos hier pflegt ATAMYA. Partner können Schreibzugriff bekommen, Lesezugriff für viele Informationen ist public. Für einige spezielle Repos muß Lesezugriff angefordert werden.
 - Fragen, Fehler und Wünsche schickt ihr als Ticket an den ATAMYA-Support (Jira). Nennt dabei das Repo und die Version. Verbesserungsvorschläge bauen wir selbst ein.
-- Sicherheitsprobleme meldet ihr ebenfalls als Ticket, mit dem Vermerk „vertraulich“ (siehe `SECURITY.md`).
+- Sicherheitsprobleme meldet ihr ebenfalls als Ticket, mit dem Vermerk „vertraulich“ (siehe  [`SECURITY.md`]).
 
 [`README.md`]: https://github.com/atamya-gmbh/.github/blob/main/profile/README.md
 [`LICENSE`]: https://github.com/atamya-gmbh/.github/blob/main/profile/LICENSE
