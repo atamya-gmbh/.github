@@ -71,7 +71,7 @@ Neue Plugins startet ihr mit dem Plugin Framework `plugin-framework` („Use thi
 **Zusammenarbeit**
 - Die Repos hier pflegt ATAMYA. Partner können Schreibzugriff bekommen, Lesezugriff für viele Informationen ist public. Für einige spezielle Repos muß Lesezugriff angefordert werden.
 - Fragen, Fehler und Wünsche schickt ihr als Ticket an den ATAMYA-Support (Jira). Nennt dabei das Repo und die Version. Verbesserungsvorschläge bauen wir selbst ein.
-- Sicherheitsprobleme meldet ihr ebenfalls als Ticket, mit dem Vermerk „vertraulich“ (siehe  [`SECURITY.md`]).
+- Sicherheitsprobleme meldet ihr ebenfalls als Ticket, mit dem Vermerk „vertraulich“ (siehe [`SECURITY.md`]).
 
 [`README.md`]: https://github.com/atamya-gmbh/.github/blob/main/profile/README.md
 [`LICENSE`]: https://github.com/atamya-gmbh/.github/blob/main/profile/LICENSE
